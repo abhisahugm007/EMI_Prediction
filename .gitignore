@@ -1,0 +1,76 @@
+# Python Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Data files (large datasets)
+data/*.csv
+data/*.parquet
+data/*.pkl
+*.csv
+*.parquet
+
+# Keep only data folder structure
+!data/.gitkeep
+
+# Model files (large pickle/joblib files)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+
+# Streamlit
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+
+# Large output files
+outputs/
+results/
+plots/*.png
+plots/*.jpg
+
+# Temporary files
+tmp/
+temp/
